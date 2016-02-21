@@ -16,7 +16,7 @@
 * kith => Gestandene
 * watcher => Wächter
 * will-o-wisp => [Irrlicht](http://de.wikipedia.org/wiki/Irrlicht)
-* niedergeschlagen => niedergsestreckt
+* niedergeschlagen => niedergestreckt
 
 ## Herkunftsbezeichnungen
 * (Eir) Glanfath
